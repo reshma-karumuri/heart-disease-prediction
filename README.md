@@ -11,4 +11,5 @@ Python, Pandas, Matplotlib, Seaborn, Streamlit, Scikit-learn, NumPy, Joblib
 
 ## How to Run
 pip install -r requirements.txt
+
 streamlit run app.py
