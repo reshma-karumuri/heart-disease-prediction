@@ -2,12 +2,12 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-# Files load cheyadam
+# Files load 
 model = joblib.load("Logistic_heart.pkl")
 scaler = joblib.load("scaler.pkl")
 expected_columns = joblib.load("columns.pkl")
 
-# Title - Professional
+# Title
 st.title("Heart Disease Prediction System ❤️")
 st.write("Developed by Reshma")
 st.write("Enter patient details to predict heart disease risk")
