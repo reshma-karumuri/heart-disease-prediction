@@ -1,18 +1,14 @@
-# ❤️ Heart Disease Prediction System
+# Heart Disease Prediction App
 
-A Machine Learning web application to predict heart disease risk based on patient health parameters.
+## About Project
+This app predicts heart disease risk.
 
-## 🔗 Live Demo
-https://heart-disease-ml-app-reshma.streamlit.app/
+5 ML models were compared - Logistic Regression, KNN, SVM, Decision Tree and Naive Bayes.
+Logistic Regression achieved the best accuracy of 86.96%, so it was selected for the final prediction.
 
-## 🛠️ Technologies Used
-- Python
-- pandas
-- seaborn
-- matplotlib
-- Streamlit
-- Scikit-learn
-- Logistic Regression
-  
-## 👩‍💻 Developed by
-Reshma Karumuri
+## Technologies Used
+Python, Pandas, Matplotlib, Seaborn, Streamlit, Scikit-learn, NumPy, Joblib
+
+## How to Run
+pip install -r requirements.txt
+streamlit run app.py
