@@ -7,9 +7,12 @@ https://heart-disease-ml-app-reshma.streamlit.app/
 
 ## 🛠️ Technologies Used
 - Python
+- pandas
+- seaborn
+- matplotlib
 - Streamlit
 - Scikit-learn
-- Pandas
-
+- Logistic Regression
+  
 ## 👩‍💻 Developed by
 Reshma Karumuri
